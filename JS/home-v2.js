@@ -383,9 +383,14 @@ Object.assign(translations.en, {
   notice1_head: "🇰🇬 Registration for 2027 group tours is open!",
   notice1_text: "Three travel styles and two guide languages. Please choose the one that suits you. When a departure is full, it is closed in the form right away.",
   notice1_btn: "Register now",
+  notice1_s_title: "🏔️ Summer group tours",
+  notice1_s_text: "Our Song-Kul classic (the heart of nomad life) group tour with an English-speaking guide now also has a <b>Chinese-speaking travel assistant</b>, so you can communicate with peace of mind and get to know the local culture more deeply.",
+  notice1_a_title: "🍂 Autumn group tours",
+  notice1_a_text: "There are no group tours in September 2027, but autumn tours open in <b>October and November</b>: come and see the golden valleys and a different side of Kyrgyzstan!",
+  notice1_note: "Click the link to fill in the registration form (the form closes when tours are full).",
   notice2_tag: "Private tours · TLH 10-day horse & off-road",
   notice2_head: "🇰🇬 Private tour registration",
-  notice2_text: "The TLH 10-day horse-riding and off-road tour is open for <b>private tours only</b>.<br />2027 private tours with a <b>Chinese-speaking guide are full</b>; with an <b>English-speaking guide, late June and early September</b> are still available.",
+  notice2_text: "The TLH 10-day horse-riding and off-road tour is open for <b>private tours only</b>.<br />2027 private tours with a <b>Chinese-speaking guide are full</b>; with an <b>English-speaking guide, late June and early September</b> are still available.<br />One last 2027 private tour with a Chinese-speaking guide is still open: <b>15–23 August</b>.",
 });
 Object.assign(translations.zh, {
   notice_title: "報名公告",
@@ -393,9 +398,14 @@ Object.assign(translations.zh, {
   notice1_head: "🇰🇬 歡迎報名 2027 拼團！",
   notice1_text: "三種風格類型，兩種導遊。請依需求選擇，該團期如滿額，會直接關閉選項。",
   notice1_btn: "立即報名",
+  notice1_s_title: "🏔️ 夏日拼團",
+  notice1_s_text: "頌湖經典遊牧之心英文導遊團，特別新增<b>「中文隨行助理」</b>，讓大家在旅途中溝通更加安心，也能深入認識當地文化。",
+  notice1_a_title: "🍂 秋日拼團",
+  notice1_a_text: "2027 年 9 月沒有安排拼團，但 <b>10 月及 11 月</b>將開放秋日行程，帶大家欣賞金黃色的山谷，感受不一樣的吉爾吉斯！",
+  notice1_note: "請點選連結，填寫報名表（額滿關閉表單）",
   notice2_tag: "私人團・TLH 十日騎馬越野",
   notice2_head: "🇰🇬 私人團報名公告",
-  notice2_text: "TLH 十日騎馬越野行程僅開放「私人團」報名。<br />2027 私人團<b>中文團已額滿</b>，<b>英文團仍有六月底和九月初</b>可以開團。",
+  notice2_text: "TLH 十日騎馬越野行程僅開放「私人團」報名。<br />2027 私人團<b>中文團已額滿</b>，<b>英文團仍有六月底和九月初</b>可以開團。<br />2027 年中文私人團僅剩最後一個檔期：<b>8 月 15 日－8 月 23 日</b>。",
 });
 
 // ---------- How to choose: private vs. group, Chinese vs. English guide ----------
